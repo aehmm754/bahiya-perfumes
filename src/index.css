@@ -1,0 +1,96 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-cairo {
+    font-family: 'Cairo', sans-serif;
+  }
+  .font-tajawal {
+    font-family: 'Tajawal', sans-serif;
+  }
+  .font-amiri {
+    font-family: 'Amiri', serif;
+  }
+
+  /* Fresh Green & Emerald Luxury Gradients */
+  .text-green-gradient {
+    background: linear-gradient(135deg, #0d3824 0%, #1c5236 40%, #2e7d52 70%, #123826 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-emerald-bright {
+    background: linear-gradient(180deg, #1b4332 0%, #2d6a4f 50%, #155d3b 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Gold Accent Text Gradient */
+  .text-gold-gradient {
+    background: linear-gradient(135deg, #708238 0%, #b5a034 50%, #7a6b18 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  /* Glassmorphic Light Pistachio Card */
+  .glass-card-light {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(46, 125, 82, 0.18);
+    box-shadow: 0 10px 30px rgba(27, 67, 50, 0.06), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  }
+
+  .glass-card-hover {
+    transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .glass-card-hover:hover {
+    border-color: rgba(46, 125, 82, 0.4);
+    box-shadow: 0 20px 45px rgba(27, 67, 50, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    transform: translateY(-4px);
+  }
+
+  /* Pistachio & Mint Glow Effects */
+  .green-glow-sm {
+    box-shadow: 0 0 20px rgba(46, 125, 82, 0.15);
+  }
+  .green-glow-lg {
+    box-shadow: 0 0 45px rgba(46, 125, 82, 0.25);
+  }
+}
+
+/* Custom Scrollbars in Light Mint Green */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #f2f7f2;
+}
+::-webkit-scrollbar-thumb {
+  background: #a3c4a8;
+  border-radius: 9999px;
+  border: 1px solid rgba(46, 125, 82, 0.2);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2e7d52;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(1deg); }
+}
+
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+.shimmer-green {
+  background: linear-gradient(90deg, rgba(46,125,82,0) 0%, rgba(46,125,82,0.15) 50%, rgba(46,125,82,0) 100%);
+  background-size: 200% 100%;
+  animation: shimmer 3s infinite;
+}

@@ -1,0 +1,852 @@
+[
+  {
+    "id": "bah-001",
+    "nameAr": "أول الحكايات (باهية)",
+    "nameEn": "Awwal Al Hikayat - Bahia",
+    "category": "الأكثر طلباً",
+    "gender": "للجنسين",
+    "poeticDescription": "العطر التوقيعي الأول لباهية في صحنايا. خلطة ملكية سرية تجمع بين نضارة الزعفران الشامي، العنب الأبيض المقطر، ودهن العود السيلاني الفاخر مع أريج المسك الأبيض والياسمين.",
+    "signatureTrait": "الأكثر طلباً في صحنايا والدول العربية - ثبات 72 ساعة",
+    "notes": {
+      "top": ["زعفران أحمر شامي", "عنب أبيض مقطر", "برغموت"],
+      "heart": ["ياسمين صحنايا", "ورد جوري دمشقي", "عنبر خام"],
+      "base": ["دهن العود السيلاني", "مسك أبيض كريستالي", "صندل عتيق"]
+    },
+    "pricesUSD": {
+      "60ml": 110,
+      "100ml": 180,
+      "150ml": 250
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 340,
+    "bottleColor": "#3d5c3a"
+  },
+  {
+    "id": "bah-002",
+    "nameAr": "لاكوست وايت (Lacoste White)",
+    "nameEn": "Lacoste Blanc L.12.12",
+    "category": "الأكثر طلباً",
+    "gender": "رجالي",
+    "poeticDescription": "عبير الانتعاش الرياضي الراقي والنقاء المطلق. يمتزج فيه الجريب فروت مع الهيل وزهر ماري غولد والجلد الأبيض والأرز لتجربة حيوية جذابة.",
+    "signatureTrait": "انتعاش الصباح الرياضي - جاذبية ونقاء لا يوصف",
+    "notes": {
+      "top": ["جريب فروت صوري", "هيل هندي", "إكليل الجبل"],
+      "heart": ["ماري غولد", "يلانج يلانج", "توبيروز"],
+      "base": ["جلد أبيض ناعم", "خشب الأرز", "فتيفر"]
+    },
+    "pricesUSD": {
+      "60ml": 75,
+      "100ml": 120,
+      "150ml": 165
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 215,
+    "bottleColor": "#4a7c59"
+  },
+  {
+    "id": "bah-003",
+    "nameAr": "أكوا دي جيو (Acqua Di Gio)",
+    "nameEn": "Acqua Di Gio Armani",
+    "category": "الأكثر طلباً",
+    "gender": "رجالي",
+    "poeticDescription": "نسيم البحر الأبيض المتوسط ودفء الشمس. توليفة برغموت صقلي مع نفحات بحرية منعشة وخشب الأرز لمنحك إحساساً ملكياً بالانتعاش والحرية.",
+    "signatureTrait": "أيقونة العطور البحرية العاليمة - فوحان ساحر",
+    "notes": {
+      "top": ["نفحات بحرية نصرانية", "ليمون برغموت", "ياسمين"],
+      "heart": ["الروزماري العطري", "جوزة الطيب", "خوخ بحري"],
+      "base": ["خشب الأرز السوري", "مسك أبيض", "باتشولي"]
+    },
+    "pricesUSD": {
+      "60ml": 85,
+      "100ml": 135,
+      "150ml": 190
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 198,
+    "bottleColor": "#52796f"
+  },
+  {
+    "id": "bah-004",
+    "nameAr": "إمبريال فالي (Imperial Valley Gissah)",
+    "nameEn": "Imperial Valley Gissah",
+    "category": "الأكثر طلباً",
+    "gender": "للجنسين",
+    "poeticDescription": "العطر الساحر الذي أذهل الجميع في الخليج والدول العربية. يمزج بين الدارسين الإيطالي، العنبر الأشهب، والعطور الخشبية النادرة في قالب ملوكي فاخر.",
+    "signatureTrait": "فوحان استثنائي يخطف الأنفاس في كل مناسبة",
+    "notes": {
+      "top": ["داڤانا", "برغموت صقلي", "فلفل وردي"],
+      "heart": ["عنبر أشهب", "جلد مخملي", "روزماري"],
+      "base": ["عود كمبودي", "مسك فاخر", "فتيفر دافئ"]
+    },
+    "pricesUSD": {
+      "60ml": 95,
+      "100ml": 155,
+      "150ml": 215
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 280,
+    "bottleColor": "#354f52"
+  },
+  {
+    "id": "bah-005",
+    "nameAr": "عود مضاوي (Oud Madawi)",
+    "nameEn": "Oud Madawi Arabian",
+    "category": "الأكثر طلباً",
+    "gender": "للجنسين",
+    "poeticDescription": "عطر الفخامة الشرقية الرقيقة. يتعانق فيه إكسير تفاح جبال الشام والخوخ العطري مع أريج الورد والياسمين وقاعدة من العود والمسك والكهرمان.",
+    "signatureTrait": "أريج ذكي وفاخر - لمسة مخملية ساحرة",
+    "notes": {
+      "top": ["زهر التفاح الشامي", "خوخ عطري"],
+      "heart": ["ورد جوري معتق", "ياسمين بلدي"],
+      "base": ["عود معتق", "مسك غزال", "عنبر ذهبي"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 145,
+      "150ml": 200
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 260,
+    "bottleColor": "#2f3e46"
+  },
+  {
+    "id": "bah-006",
+    "nameAr": "بلو شانيل (Bleu de Chanel)",
+    "nameEn": "Bleu de Chanel Eau de Parfum",
+    "category": "الأكثر طلباً",
+    "gender": "رجالي",
+    "poeticDescription": "عنوان الرجولة العصرية والأنوثة المستحيلة. تركيبة خشبية أروماتك تجمع الجريب فروت والبخور النادر والنعناع العطري مع خشب الأرز والعنبر.",
+    "signatureTrait": "العطر الأكثر طلباً للرجال الأكابر - الجاذبية المطلقة",
+    "notes": {
+      "top": ["جريب فروت", "نعناع عطري", "فلفل وردي"],
+      "heart": ["زنجبيل هندي", "جوزة الطيب", "ياسمين"],
+      "base": ["بخور اللبان", "خشب الأرز", "صندل عتيق"]
+    },
+    "pricesUSD": {
+      "60ml": 100,
+      "100ml": 160,
+      "150ml": 225
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 410,
+    "bottleColor": "#1b4332"
+  },
+  {
+    "id": "bah-007",
+    "nameAr": "فالنتينو دونا أبسولو (Valentino)",
+    "nameEn": "Valentino Donna Born in Roma",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "عطر الأنوثة الإيطالية الراقية. يتعانق فيه الياسمين الشامي الفاخر مع الفانيليا السوداء والخشب العطري لطلة ملكية تأسر العقول.",
+    "signatureTrait": "جاذبية أنثوية استثنائية - إحساس روماني مذهل",
+    "notes": {
+      "top": ["كشمش أسود", "فلفل وردي", "برغموت"],
+      "heart": ["ياسمين جرانديفلوروم", "ياسمين الشاي"],
+      "base": ["فانيليا بوربون", "خشب الكشمير", "أرز"]
+    },
+    "pricesUSD": {
+      "60ml": 95,
+      "100ml": 150,
+      "150ml": 210
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 185,
+    "bottleColor": "#6b9080"
+  },
+  {
+    "id": "bah-008",
+    "nameAr": "هودسون فالي (Hudson Valley Gissah)",
+    "nameEn": "Hudson Valley Gissah",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "سيمفونية الأوركيد والورود المخملية مع العنب الأسود والعنبر الصافي. عطر شرقي غاية في الرقة والجمال المستوحى من سحر الطبيعة الخلابة.",
+    "signatureTrait": "عبير ساحر ناعم وناعم - ثبات ملحوظ",
+    "notes": {
+      "top": ["عنب أسود", "برغموت صقلي", "توت بري"],
+      "heart": ["ورد مخملي", "أوركيد نادِر", "ياسمين"],
+      "base": ["عنبر أبيض", "مسك حريري", "صندل"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 140,
+      "150ml": 195
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 210,
+    "bottleColor": "#a3b18a"
+  },
+  {
+    "id": "bah-009",
+    "nameAr": "ليبرا إيف سان لوران (Libre YSL)",
+    "nameEn": "YSL Libre Eau de Parfum",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "عطر الحرية والأنوثة المستقلة. يجمع زهر البرتقال من المغرب مع اللافندر الفرنسي الملكي والفانيليا الغنية لمنحك بومضات رائعة.",
+    "signatureTrait": "عطر الحرية والأناقة الذهبية - ثبات فائق",
+    "notes": {
+      "top": ["لافندر فرنسي", "ماندارين", "كشمش أسود"],
+      "heart": ["زهر البرتقال المغربي", "ياسمين بلدي"],
+      "base": ["فانيليا مدغشقر", "خشب الأرز", "عنبر"]
+    },
+    "pricesUSD": {
+      "60ml": 95,
+      "100ml": 155,
+      "150ml": 220
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 315,
+    "bottleColor": "#588157"
+  },
+  {
+    "id": "bah-010",
+    "nameAr": "مس ديور شيري (Miss Dior Cherie)",
+    "nameEn": "Miss Dior Cherie Luxury Edition",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "عبير البهجة والدلال الأنثوي. مزيج من الفراولة العطرية والشارلوت مع الورد الجوري والباتشولي والفشار المكرمل الأنيق.",
+    "signatureTrait": "دلال أنثوي ساحر - رقة لا تُنسى",
+    "notes": {
+      "top": ["فراولة عطريّة", "توت بري", "ماندارين"],
+      "heart": ["ورد جوري دمشقي", "فاوانيا بيضاء"],
+      "base": ["باتشولي معتق", "مسك أنثوي", "عنبر"]
+    },
+    "pricesUSD": {
+      "60ml": 85,
+      "100ml": 135,
+      "150ml": 185
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.8,
+    "reviewCount": 170,
+    "bottleColor": "#84a98c"
+  },
+  {
+    "id": "bah-011",
+    "nameAr": "ون أند أونلي (The One & Only Dolce)",
+    "nameEn": "The One & Only Royal",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "العطر الوحيد الذي يجذب القلوب بلا استئذان. يتألق فيه البنفسج مع القهوة العطرية والكمثرى والفانيليا في سحر دافئ متوهج.",
+    "signatureTrait": "سحر البنفسج والقهوة - طابع ملكي مميز",
+    "notes": {
+      "top": ["بنفسج نادِر", "برغموت", "كمثرى"],
+      "heart": ["قهوة محمصة", "زهر البرتقال", "سوسن"],
+      "base": ["فانيليا", "باتشولي", "عنبر"]
+    },
+    "pricesUSD": {
+      "60ml": 85,
+      "100ml": 130,
+      "150ml": 180
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 140,
+    "bottleColor": "#3a5a40"
+  },
+  {
+    "id": "bah-012",
+    "nameAr": "غود غيرل فلفت (Good Girl Velvet Fatal)",
+    "nameEn": "Good Girl Velvet Fatale Carolina Herrera",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "إكسير الإغراء المخملي. يجمع اللوز المحمص والقهوة المكثفة مع مسك الروم والياسمين والكاكاو والسمسم العطري.",
+    "signatureTrait": "غموض وجاذبية مخملية - ثبات جبار",
+    "notes": {
+      "top": ["لوز محمص", "قهوة سوداء", "برغموت"],
+      "heart": ["مسك الروم (توبيروز)", "ياسمين سامباك"],
+      "base": ["تونكا برزيلية", "كاكاو معتق", "فانيليا"]
+    },
+    "pricesUSD": {
+      "60ml": 95,
+      "100ml": 150,
+      "150ml": 210
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 230,
+    "bottleColor": "#31572c"
+  },
+  {
+    "id": "bah-013",
+    "nameAr": "خمرة قهوة (Khamrah Qahwa Lattafa)",
+    "nameEn": "Khamrah Qahwa Special Reserve",
+    "category": "مطلوب",
+    "gender": "للجنسين",
+    "poeticDescription": "الإصدار الأسطوري الأكثر طلباً! خمرة القهوة العربية المعتقة بالهيل السيلاني والقرفة والقرفة المحمصة مع التونكا والفانيليا ودفء العنبر.",
+    "signatureTrait": "دفء القهوة العربية الفاخرة - فوحان هائل",
+    "notes": {
+      "top": ["قهوة عربية محمصة", "هيل هندي", "قرفة"],
+      "heart": ["تمر فاخر", "حلوى البالينا", "ميرمية"],
+      "base": ["فانيليا سوداء", "عنبر dافئ", "بنزوين"]
+    },
+    "pricesUSD": {
+      "60ml": 80,
+      "100ml": 130,
+      "150ml": 175
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 390,
+    "bottleColor": "#4f772d"
+  },
+  {
+    "id": "bah-014",
+    "nameAr": "كريد أڤينتوس (Creed Aventus)",
+    "nameEn": "Creed Aventus Royal Batch",
+    "category": "مطلوب",
+    "gender": "رجالي",
+    "poeticDescription": "ملك العطور الرجالية بلا منازع. يمزج الأناناس الأسود والبرغموت الشامي مع الكشمش الأسود وأخشاب البتولا والمسك والعنبر.",
+    "signatureTrait": "الفخامة والجاه الأسطوري - بصمة العظماء",
+    "notes": {
+      "top": ["أناناس ملكي", "برغموت", "كشمش أسود"],
+      "heart": ["خشب البتولا", "باتشولي", "ورد دمشقي"],
+      "base": ["مسك الغزال", "عنبر بحري", "فانيليا"]
+    },
+    "pricesUSD": {
+      "60ml": 120,
+      "100ml": 195,
+      "150ml": 270
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 520,
+    "bottleColor": "#132a13"
+  },
+  {
+    "id": "bah-015",
+    "nameAr": "فيرزاتشي إيروس (Versace Eros)",
+    "nameEn": "Versace Eros Flame & Blue",
+    "category": "مطلوب",
+    "gender": "رجالي",
+    "poeticDescription": "عطر القوة والعاطفة المتوهجة. النعناع الأخضر المنعش والتفاح مع الفانيليا الدافئة وفول التونكا وخشب الأرز السوري.",
+    "signatureTrait": "طاقة وجاذبية لا تقاوم - فوحان ليلي ممتاز",
+    "notes": {
+      "top": ["نعناع بري", "تفاح أخضر", "ليمون إيطالي"],
+      "heart": ["فول التونكا", "إبرة الراعي", "أمبروكسان"],
+      "base": ["فانيليا مدغشقر", "خشب الأرز", "فتيفر"]
+    },
+    "pricesUSD": {
+      "60ml": 80,
+      "100ml": 125,
+      "150ml": 175
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 290,
+    "bottleColor": "#31572c"
+  },
+  {
+    "id": "bah-016",
+    "nameAr": "توم فورد أومبريه لذر (Tom Ford Leather)",
+    "nameEn": "Tom Ford Ombré Leather",
+    "category": "مطلوب",
+    "gender": "للجنسين",
+    "poeticDescription": "فخامة الجلد الفاخر مع أريج الهيل والياسمين والباتشولي والمسك الداكن. تعبير عن الأناقة والرجولة الثرية.",
+    "signatureTrait": "عبير الجلود المخملية - هيبة وثبات أسطوري",
+    "notes": {
+      "top": ["هيل معتق", "توابل حارة"],
+      "heart": ["جلد أسود فاخر", "ياسمين سامباك"],
+      "base": ["عنبر أسود", "باتشولي", "طحلب البلوط"]
+    },
+    "pricesUSD": {
+      "60ml": 110,
+      "100ml": 175,
+      "150ml": 240
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 310,
+    "bottleColor": "#183a1d"
+  },
+  {
+    "id": "bah-017",
+    "nameAr": "أكويا قصة (Akoya Gissah)",
+    "nameEn": "Akoya Gissah Special Edition",
+    "category": "مطلوب",
+    "gender": "للجنسين",
+    "poeticDescription": "جوهرة لؤلؤية من التوابل الدافئة والأخشاب العطرية، تعزف لحناً من العنبر النقي والباتشولي مع لمسات المسك الذهبي.",
+    "signatureTrait": "أريج لؤلؤي مميز - إقبال واسع في العالم العربي",
+    "notes": {
+      "top": ["فلفل وردي", "جوزة الطيب", "برغموت"],
+      "heart": ["باتشولي", "ورد مخملي", "جلد ناعم"],
+      "base": ["عنبر ذهبي", "مسك", "خشب الصندل"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 145,
+      "150ml": 200
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 195,
+    "bottleColor": "#4d7c0f"
+  },
+  {
+    "id": "bah-018",
+    "nameAr": "أوراج لويس فيتون (Orage LV)",
+    "nameEn": "Louis Vuitton Orage Luxury",
+    "category": "مطلوب",
+    "gender": "رجالي",
+    "poeticDescription": "عاصفة نبيذة من الباتشولي والفتيفر والبرغموت والزنبق. يجسد قوة الطبيعة ورقتها في آنٍ واحد للرجل المتميز.",
+    "signatureTrait": "نقاء النيش النادر - فخامة هادئة وراقية",
+    "notes": {
+      "top": ["برغموت صقلي", "جريت فروت"],
+      "heart": ["سوسن فرنسي", "باتشولي نقي"],
+      "base": ["فتيفر جاف", "مسك أبيض", "خشب الأرز"]
+    },
+    "pricesUSD": {
+      "60ml": 115,
+      "100ml": 185,
+      "150ml": 260
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 160,
+    "bottleColor": "#15803d"
+  },
+  {
+    "id": "bah-019",
+    "nameAr": "لاميل إلكسير (Le Male Elixir Gaultier)",
+    "nameEn": "Le Male Elixir Jean Paul Gaultier",
+    "category": "مطلوب",
+    "gender": "رجالي",
+    "poeticDescription": "الإكسير الذهبي المتوهج. العسل الطبيعي مع اللافندر الساحر والتونكا الدافئة والنعناع والجينسنغ مع لمسة عنبرية جذابة.",
+    "signatureTrait": "دفء العسل واللافندر - فوحان لا يُضاهى",
+    "notes": {
+      "top": ["نعناع بري", "لافندر ملكي"],
+      "heart": ["عسل طبيعي", "تونكا برزيلية"],
+      "base": ["فانيليا سوداء", "جاوة بنزوين", "عنبر"]
+    },
+    "pricesUSD": {
+      "60ml": 95,
+      "100ml": 150,
+      "150ml": 210
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 275,
+    "bottleColor": "#166534"
+  },
+  {
+    "id": "bah-020",
+    "nameAr": "إيف سان لوران واي (YSL Y Eau de Parfum)",
+    "nameEn": "YSL Y Eau de Parfum Royal",
+    "category": "مطلوب",
+    "gender": "رجالي",
+    "poeticDescription": "عطر الإنجاز والتميز. التفاح الأخضر مع الزنجبيل والميرمية العطرية وتونكا وأخشاب الأرز العريقة لطلة مفعمة بالثقة.",
+    "signatureTrait": "حضور عصري مبهر - الأكثر إقبالاً للشباب الأكابر",
+    "notes": {
+      "top": ["تفاح أخضر", "زنجبيل طازج", "برغموت"],
+      "heart": ["ميرمية عطريّة", "إبرة الراعي", "توت العرعر"],
+      "base": ["تونكا", "خشب الأرز", "عنبر خشب"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 140,
+      "150ml": 195
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 305,
+    "bottleColor": "#14532d"
+  },
+  {
+    "id": "bah-021",
+    "nameAr": "ميغامار (Megamare Orto Parisi)",
+    "nameEn": "Megamare Orto Parisi Extrait",
+    "category": "مطلوب",
+    "gender": "للجنسين",
+    "poeticDescription": "عمق المحيطات والأمواج الثائرة! العطر الأكثر ثباتاً في التاريخ، ينبض بأعشاب البحر المالحة والعنبر البحري والمسك المائي الأسطوري.",
+    "signatureTrait": "ثبات خارق يتجاوز 5 أيام - فوحان بحري مهيب",
+    "notes": {
+      "top": ["نفحات بحرية مالحة", "برغموت", "ليمون"],
+      "heart": ["أعشاب بحرية نادِرة", "كالون مائي"],
+      "base": ["عنبر بحري أشهب", "مسك مكثف", "أخشاب طافية"]
+    },
+    "pricesUSD": {
+      "60ml": 110,
+      "100ml": 175,
+      "150ml": 245
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 430,
+    "bottleColor": "#064e3b"
+  },
+  {
+    "id": "bah-022",
+    "nameAr": "عود وود توم فورد (Oud Wood Tom Ford)",
+    "nameEn": "Oud Wood Tom Ford Private Blend",
+    "category": "مطلوب",
+    "gender": "للجنسين",
+    "poeticDescription": "عطر العود الأنيق الفاخر. خشب العود النادر مع خشب الصندل، الهيل الهندي، الفلفل الصيني، ودفء الفانيليا والعنبر.",
+    "signatureTrait": "أنبل عطور العود العالمية - هيبة هادئة وراقية",
+    "notes": {
+      "top": ["هيل هندي", "فلفل صيني", "خشب الماهوجني"],
+      "heart": ["خشب العود النادر", "صندل معتق", "فتيفر"],
+      "base": ["فانيليا مدغشقر", "تونكا", "عنبر"]
+    },
+    "pricesUSD": {
+      "60ml": 115,
+      "100ml": 180,
+      "150ml": 255
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 380,
+    "bottleColor": "#022c22"
+  },
+  {
+    "id": "bah-023",
+    "nameAr": "الكسندريا 2 زيرجوف (Alexandria II Xerjoff)",
+    "nameEn": "Alexandria II Xerjoff Oud",
+    "category": "مطلوب",
+    "gender": "للجنسين",
+    "poeticDescription": "تحفة النيش الإيطالية. الخزامى الملكية مع الورد، خشب الأرز، خشب الصندل، وعود لاوس المعتق لأكثر من 30 عاماً.",
+    "signatureTrait": "قمة النيش الإيطالي - فخامة ملكية متكاملة",
+    "notes": {
+      "top": ["خزامى بروفانس", "هيل", "قرفة", "أبل"],
+      "heart": ["ورد سوري", "زنبق الوادي", "أرز"],
+      "base": ["عود لاوسي معتق", "صندل", "فانيليا", "عنبر"]
+    },
+    "pricesUSD": {
+      "60ml": 130,
+      "100ml": 210,
+      "150ml": 290
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 265,
+    "bottleColor": "#155e75"
+  },
+  {
+    "id": "bah-024",
+    "nameAr": "ون مليون (1 Million Paco Rabanne)",
+    "nameEn": "1 Million Royal Paco Rabanne",
+    "category": "مطلوب",
+    "gender": "رجالي",
+    "poeticDescription": "عطر الذهب والجرأة. المندرين المنعش مع القرفة الحارة والورد والجلود الفاخرة والعنبر المعتّق لطلة لا تُنسى.",
+    "signatureTrait": "تألق الذهب الحقيقي - جاذبية وحيوية خيالية",
+    "notes": {
+      "top": ["ماندارين دموي", "نعناع عطري", "جريب فروت"],
+      "heart": ["قرفة سيلانية", "توابل حارة", "ورد"],
+      "base": ["جلد فاخر", "عنبر ذهبي", "باتشولي"]
+    },
+    "pricesUSD": {
+      "60ml": 80,
+      "100ml": 130,
+      "150ml": 180
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.8,
+    "reviewCount": 320,
+    "bottleColor": "#854d0e"
+  },
+  {
+    "id": "bah-025",
+    "nameAr": "الثائر دي مارلي (Althaïr Parfums de Marly)",
+    "nameEn": "Althaïr Parfums de Marly",
+    "category": "مطلوب",
+    "gender": "رجالي",
+    "poeticDescription": "عطر الفانيليا الرجالية الأكثر فخامة في العالم. الفانيليا الملكية مع أزهار البرتقال، الهيل، القرفة، وأخشاب الغاياك الدفيئة.",
+    "signatureTrait": "أرقى عطور الفانيليا والعود النيش - جاذبية ملكية",
+    "notes": {
+      "top": ["هيل هندي", "زهر البرتقال", "قرفة"],
+      "heart": ["فانيليا بوربون ثرية", "إليمي"],
+      "base": ["خشب الغاياك", "برالين", "أمبروكسان"]
+    },
+    "pricesUSD": {
+      "60ml": 120,
+      "100ml": 190,
+      "150ml": 265
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 240,
+    "bottleColor": "#a16207"
+  },
+  {
+    "id": "bah-026",
+    "nameAr": "لالونا قصة (La Luna Gissah)",
+    "nameEn": "La Luna Gissah Women",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "سحر ضوء القمر الأنثوي. مزيج من العنب الأسود والورود البيضاء والمسك المخملي والعنبر الحريري لليالي رومانسية هادئة.",
+    "signatureTrait": "رومانسية ضوء القمر - رقة وثبات دائم",
+    "notes": {
+      "top": ["عنب أسود", "كمثرى نصرانية"],
+      "heart": ["ورد أبيض", "ياسمين بلدي", "سوسن"],
+      "base": ["مسك حريري", "فانيليا", "خشب الأرز"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 140,
+      "150ml": 190
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 195,
+    "bottleColor": "#047857"
+  },
+  {
+    "id": "bah-027",
+    "nameAr": "فيرزاتشي كريستال نوار (Versace Crystal Noir)",
+    "nameEn": "Versace Crystal Noir Women",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "عطر الغموض والأناقة الليلية. جوز الهند العطري مع الهيل والهيل والزنجبيل وغاردينيا المخملية والعنبر والمسك.",
+    "signatureTrait": "غموض أنثوي متوهج - جاذبية ليلية ساحرة",
+    "notes": {
+      "top": ["هيل", "زنجبيل", "فلفل أسود"],
+      "heart": ["جوز الهند", "غاردينيا", "زهر البرتقال"],
+      "base": ["عنبر أسود", "مسك", "صندل"]
+    },
+    "pricesUSD": {
+      "60ml": 85,
+      "100ml": 135,
+      "150ml": 185
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 210,
+    "bottleColor": "#0f766e"
+  },
+  {
+    "id": "bah-028",
+    "nameAr": "جادور ديور (J'adore Dior)",
+    "nameEn": "J'adore Dior Royal Gold",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "باقة من أثمن أزهار العالم. الياسمين الصيني مع الورد الجوري واليلانج يلانج والبرقوق مع لمسة مسك أنثوية خالدة.",
+    "signatureTrait": "باقة أزهار ملكية - عنوان الأنوثة الذهبية",
+    "notes": {
+      "top": ["كمثرى", "شمام", "برغموت", "خوخ"],
+      "heart": ["ياسمين سامباك", "ورد جوري", "أوركيد"],
+      "base": ["مسك أبيض", "فانيليا", "أرز"]
+    },
+    "pricesUSD": {
+      "60ml": 95,
+      "100ml": 150,
+      "150ml": 210
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 350,
+    "bottleColor": "#65a30d"
+  },
+  {
+    "id": "bah-029",
+    "nameAr": "مس لافيرن (Miss Laverne)",
+    "nameEn": "Miss Laverne Women",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "عطر الدلال والأناقة السعودية الشامية. يجمع بين أزهار الفاوانيا والورد والمسك الوردي مع لمسات من الفواكه والباتشولي الناعم.",
+    "signatureTrait": "عبير الفاوانيا الرقيق - حضور أنثوي طاغٍ",
+    "notes": {
+      "top": ["توت أسود", "برغموت"],
+      "heart": ["فاوانيا بيضاء", "ورد دمشقي", "ياسمين"],
+      "base": ["مسك وردي", "باتشولي ناعم", "عنبر"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 140,
+      "150ml": 190
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 220,
+    "bottleColor": "#4d7c0f"
+  },
+  {
+    "id": "bah-030",
+    "nameAr": "فانيلا روز (Vanilla Rose)",
+    "nameEn": "Mancera Roses Vanille",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "عطر الرومانسية اللذيذة. يتعانق فيه الورد الجوري الناضج مع فانيليا مدغشقر الغنية والليمون والمسك الأبيض في توليفة ساحرة.",
+    "signatureTrait": "سحر الورد والفانيليا - ثبات وفوحان مبهر",
+    "notes": {
+      "top": ["ليمون إيطالي", "ملاحظات مائية"],
+      "heart": ["ورد جوري دمشقي", "سكر مكرمل"],
+      "base": ["فانيليا مدغشقر", "مسك أبيض", "أرز"]
+    },
+    "pricesUSD": {
+      "60ml": 85,
+      "100ml": 135,
+      "150ml": 185
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 260,
+    "bottleColor": "#15803d"
+  },
+  {
+    "id": "bah-031",
+    "nameAr": "سكاندل باي نايت (Scandal By Night)",
+    "nameEn": "Scandal By Night Jean Paul Gaultier",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "عطر السهرات والجريئات. العسل المكرمل مع مسك الروم (التوبيروز) وجوز الهند والتونكا والباتشولي لليالي صاخبة مليئة بالدفء.",
+    "signatureTrait": "عسل التوبيروز - ثبات وجاذبية ليلية",
+    "notes": {
+      "top": ["عسل نقي", "حمرية ماندارين"],
+      "heart": ["مسك الروم (توبيروز)", "جوز هند", "ياسمين"],
+      "base": ["تونكا", "باتشولي", "صندل"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 145,
+      "150ml": 200
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 205,
+    "bottleColor": "#166534"
+  },
+  {
+    "id": "bah-032",
+    "nameAr": "كريد أبيض (Creed Silver Mountain / Love in White)",
+    "nameEn": "Creed Silver Mountain Water",
+    "category": "نسائي",
+    "gender": "للجنسين",
+    "poeticDescription": "شلالات جبال الألب والنقاء السويسري الناصع. أوراق الشاي الأخضر مع الكشمش الأسود والبرغموت والصندل والمسك لأعلى درجات الانتعاش.",
+    "signatureTrait": "نقاء الشاي الأخضر والثلج - انتعاش ملوكي",
+    "notes": {
+      "top": ["برغموت صقلي", "ماندارين"],
+      "heart": ["شاي أخضر نقي", "كشمش أسود"],
+      "base": ["مسك أبيض", "صندل", "بتولا"]
+    },
+    "pricesUSD": {
+      "60ml": 115,
+      "100ml": 180,
+      "150ml": 250
+    },
+    "intensity": 4,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 290,
+    "bottleColor": "#14532d"
+  },
+  {
+    "id": "bah-033",
+    "nameAr": "أكسينتو سوسبيرو (Accento Sospiro Xerjoff)",
+    "nameEn": "Accento Sospiro Xerjoff",
+    "category": "مطلوب",
+    "gender": "للجنسين",
+    "poeticDescription": "الأناناس والأنوثة الخشبية الإيطالية. الأناناس الطازج مع السوسن، الفلفل الوردي، الياسمين، العنبر، والمسك المخملي.",
+    "signatureTrait": "أريج الأناناس والسوسن - فوحان مبهر",
+    "notes": {
+      "top": ["أناناس طازج", "ياقوتية"],
+      "heart": ["سوسن فرنسي", "فلفل وردي", "ياسمين"],
+      "base": ["مسك مخملي", "عنبر", "فتيفر", "فانيليا"]
+    },
+    "pricesUSD": {
+      "60ml": 110,
+      "100ml": 170,
+      "150ml": 235
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 215,
+    "bottleColor": "#047857"
+  },
+  {
+    "id": "bah-034",
+    "nameAr": "بلاك أوبيوم (Black Opium YSL)",
+    "nameEn": "Black Opium YSL Women",
+    "category": "نسائي",
+    "gender": "نسائي",
+    "poeticDescription": "جرعة الإدمان الأنثوي. القهوة السوداء المكثفة مع زهر البرتقال الأبيض والياسمين والفانيليا ومدغشقر والباتشولي.",
+    "signatureTrait": "طاقة القهوة والفانيليا - إغراء لالي لا يُمحى",
+    "notes": {
+      "top": ["كمثرى", "فلفل وردي", "زهر البرتقال"],
+      "heart": ["قهوة سوداء مكثفة", "ياسمين", "لوز مر"],
+      "base": ["فانيليا مدغشقر", "باتشولي", "أرز"]
+    },
+    "pricesUSD": {
+      "60ml": 90,
+      "100ml": 145,
+      "150ml": 200
+    },
+    "intensity": 5,
+    "inStock": true,
+    "isBestseller": true,
+    "rating": 5.0,
+    "reviewCount": 380,
+    "bottleColor": "#0f766e"
+  }
+]

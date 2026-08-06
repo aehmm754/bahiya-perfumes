@@ -1,0 +1,142 @@
+// Prisma Schema for Bahiya Perfumes (باهية للعطور)
+// Datasource & Client Generator Configuration
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  USER
+  ADMIN
+  VIP
+}
+
+enum OrderStatus {
+  PENDING
+  PROCESSING
+  SHIPPED
+  DELIVERED
+  CANCELLED
+}
+
+enum Gender {
+  UNISEX
+  MEN
+  WOMEN
+}
+
+model User {
+  id        String   @id @default(uuid())
+  email     String   @unique
+  name      String
+  phone     String?
+  password  String
+  role      Role     @default(USER)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  orders    Order[]
+  reviews   Review[]
+}
+
+model Category {
+  id          String    @id @default(uuid())
+  nameAr      String    @unique // e.g. عود ملكي، مسك وعنبر
+  nameEn      String
+  slug        String    @unique
+  description String?
+  perfumes    Perfume[]
+  createdAt   DateTime  @default(now())
+}
+
+model Perfume {
+  id               String        @id @default(uuid())
+  nameAr           String        // e.g. باهية - عود السلطان الملكي
+  nameEn           String
+  poeticDescription String       @db.Text
+  category         Category      @relation(fields: [categoryId], references: [id])
+  categoryId       String
+  gender           Gender        @default(UNISEX)
+  signatureTrait   String        // e.g. ثبات يدوم 48 ساعة - فوحان ملكي
+  intensity        Int           @default(5) // 1-5 scale
+  inStock          Boolean       @default(true)
+  isBestseller     Boolean       @default(false)
+  isNewArrival     Boolean       @default(false)
+  
+  // Olfactory Pyramid (Notes)
+  topNotes         String[]      // القمة العطرية
+  heartNotes       String[]      // القلب العطري
+  baseNotes        String[]      // القاعدة العطرية
+
+  // Pricing & Sizes (60ml, 100ml, 150ml)
+  price60mlUSD     Float
+  price100mlUSD    Float
+  price150mlUSD    Float
+
+  rating           Float         @default(4.9)
+  reviewCount      Int           @default(12)
+  image            String?
+
+  createdAt        DateTime      @default(now())
+  updatedAt        DateTime      @updatedAt
+
+  orderItems       OrderItem[]
+  reviews          Review[]
+  inventoryLogs    InventoryLog[]
+}
+
+model Order {
+  id             String      @id @default(uuid())
+  orderNumber    String      @unique
+  user           User?       @relation(fields: [userId], references: [id])
+  userId         String?
+  customerName   String
+  customerPhone  String
+  customerCity   String
+  shippingAddress String
+  totalAmountUSD Float
+  currency       String      @default("SYP")
+  exchangeRate   Float       @default(14000)
+  status         OrderStatus @default(PENDING)
+  paymentMethod  String      @default("CASH_ON_DELIVERY")
+  notes          String?
+  createdAt      DateTime    @default(now())
+  updatedAt      DateTime    @updatedAt
+  items          OrderItem[]
+}
+
+model OrderItem {
+  id         String   @id @default(uuid())
+  order      Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  orderId    String
+  perfume    Perfume  @relation(fields: [perfumeId], references: [id])
+  perfumeId  String
+  size       String   // "60ml", "100ml", "150ml"
+  quantity   Int
+  unitPrice  Float
+  totalPrice Float
+}
+
+model Review {
+  id        String   @id @default(uuid())
+  perfume   Perfume  @relation(fields: [perfumeId], references: [id], onDelete: Cascade)
+  perfumeId String
+  user      User     @relation(fields: [userId], references: [id])
+  userId    String
+  rating    Int
+  comment   String
+  createdAt DateTime @default(now())
+}
+
+model InventoryLog {
+  id        String   @id @default(uuid())
+  perfume   Perfume  @relation(fields: [perfumeId], references: [id])
+  perfumeId String
+  change    Int      // + or - stock
+  reason    String
+  createdAt DateTime @default(now())
+}
